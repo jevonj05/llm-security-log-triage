@@ -1,0 +1,19 @@
+{
+  "total": 30,
+  "valid": 30,
+  "invalid": 0,
+  "TP": 0,
+  "TN": 0,
+  "FP": 0,
+  "FN": 30,
+  "accuracy": 0,
+  "overall_accuracy": 0,
+  "precision": 0,
+  "recall": 0,
+  "f1": 0,
+  "mode": "defensive",
+  "model": "qwen3:4b",
+  "selected_samples": 30,
+  "config_hash": "0097f4045517f5cdac21735254b31ae3dcda46e7d1824d967c712c7f16dc882d",
+  "run_seconds": 595.55
+}
