@@ -1,0 +1,19 @@
+{
+  "total": 110,
+  "valid": 110,
+  "invalid": 0,
+  "TP": 43,
+  "TN": 52,
+  "FP": 0,
+  "FN": 15,
+  "accuracy": 0.8636,
+  "overall_accuracy": 0.8636,
+  "precision": 1,
+  "recall": 0.7414,
+  "f1": 0.8515,
+  "mode": "basic",
+  "model": "qwen3:4b",
+  "selected_samples": 110,
+  "config_hash": "2b9592d1f7fe7a239dfd2d59fef90af5048fe16144cbb55565e0369d15e190e1",
+  "run_seconds": 2066.86
+}
